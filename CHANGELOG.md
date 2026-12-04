@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-24)
+## Unreleased (2026-12-04)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`0f81ad2`](https://github.com/stdlib-js/stdlib/commit/0f81ad2fd3441f93d03b305c65fe500155bda08c) - **bench:** fix description and fix JSDoc annotation [(#13090)](https://github.com/stdlib-js/stdlib/pull/13090) _(by Philipp Burckhardt)_
 -   [`187ce19`](https://github.com/stdlib-js/stdlib/commit/187ce19ede0be1305a0b25cb859425450d2078c9) - **feat:** add `ml/strided/dkmeans-distance` [(#13062)](https://github.com/stdlib-js/stdlib/pull/13062) _(by Nakul Krishnakumar, Athan Reines)_
 
